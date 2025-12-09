@@ -24,7 +24,7 @@ export default function CardIdeas({ data }: dataProps) {
         <p className="font-semibold text-slate-600 line-clamp-3">
           {data.title}
         </p>
-        <p className=" font-semibold">{data.slug}</p>
+        <p className=" font-semibold">{data.title}</p>
       </div>
     </div>
   );
